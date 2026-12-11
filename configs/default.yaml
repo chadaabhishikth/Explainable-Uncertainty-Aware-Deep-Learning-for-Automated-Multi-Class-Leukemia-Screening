@@ -1,0 +1,53 @@
+project:
+  name: UA-FSE-OPL-DenseNet
+  seed: 42
+
+paths:
+  dataset_root: Leukemia_Peripheral_Smear_HPF_Dataset/Leukemia_Peripheral_Smear_HPF_Dataset
+  splits_csv: splits/folds_5.csv
+  audit_summary: splits/audit_summary.json
+  checkpoints_dir: checkpoints
+  results_dir: results
+
+data:
+  n_folds: 5
+  image_size: 448
+  num_classes: 5
+  class_names:
+    - Acute Lymphoblastic Leukemia
+    - Acute Myeloid Leukemia
+    - Chronic Lymphocytic Leukemia
+    - Chronic Myeloid Leukemia
+    - Normal & Reactive
+  stain_norm: reinhard
+  hsv_nuclear_branch: true
+
+model:
+  name: ua_fse_opl_densenet
+  backbone: densenet121
+  pretrained: true
+  dual_branch: true
+  fse_enabled: true
+  dropout_p: 0.3
+
+loss:
+  lambda_opl: 0.5
+  # Clinical-risk penalty weights per true class (penalize acute FN heavily)
+  # Order: [ALL, AML, CLL, CML, Normal & Reactive]
+  class_risk_weights: [2.0, 2.5, 1.0, 1.0, 1.0]
+  acute_fn_penalty: 4.0
+
+train:
+  batch_size: 16
+  epochs: 50
+  lr: 0.0001
+  weight_decay: 0.0001
+  amp: true
+  num_workers: 2
+
+eval:
+  mc_samples: 20
+  fast_mc_dropout: true
+  ece_bins: 15
+  deferral_rates: [0.05, 0.10, 0.15]
+  gradcam_pp: true

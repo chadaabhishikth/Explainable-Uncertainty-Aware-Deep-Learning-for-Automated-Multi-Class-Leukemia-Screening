@@ -1,0 +1,76 @@
+{
+  "total_valid_images": 2832,
+  "total_corrupt_or_skipped": 0,
+  "corrupt_files": [],
+  "class_counts": {
+    "Acute Myeloid Leukemia": 747,
+    "Normal & Reactive": 574,
+    "Chronic Lymphocytic Leukemia": 533,
+    "Acute Lymphoblastic Leukemia": 492,
+    "Chronic Myeloid Leukemia": 486
+  },
+  "slide_prefixed_images": 1792,
+  "non_prefixed_images": 1040,
+  "unique_slide_prefixes": 33,
+  "cross_class_prefixes": {
+    "44201231857A": [
+      "Acute Lymphoblastic Leukemia",
+      "Normal & Reactive"
+    ],
+    "442022319551": [
+      "Acute Lymphoblastic Leukemia",
+      "Normal & Reactive"
+    ],
+    "44220980309A": [
+      "Acute Myeloid Leukemia",
+      "Normal & Reactive"
+    ]
+  },
+  "top_resolutions": {
+    "1600x1200": 2829,
+    "977x733": 1,
+    "822x617": 1,
+    "1053x790": 1
+  },
+  "image_modes": {
+    "RGB": 2830,
+    "RGBA": 2
+  },
+  "fold_class_distribution": {
+    "0": {
+      "Acute Lymphoblastic Leukemia": 63,
+      "Acute Myeloid Leukemia": 145,
+      "Chronic Lymphocytic Leukemia": 161,
+      "Chronic Myeloid Leukemia": 95,
+      "Normal & Reactive": 112
+    },
+    "1": {
+      "Acute Lymphoblastic Leukemia": 65,
+      "Acute Myeloid Leukemia": 184,
+      "Chronic Lymphocytic Leukemia": 80,
+      "Chronic Myeloid Leukemia": 98,
+      "Normal & Reactive": 105
+    },
+    "2": {
+      "Acute Lymphoblastic Leukemia": 195,
+      "Acute Myeloid Leukemia": 142,
+      "Chronic Lymphocytic Leukemia": 81,
+      "Chronic Myeloid Leukemia": 62,
+      "Normal & Reactive": 105
+    },
+    "3": {
+      "Acute Lymphoblastic Leukemia": 106,
+      "Acute Myeloid Leukemia": 131,
+      "Chronic Lymphocytic Leukemia": 101,
+      "Chronic Myeloid Leukemia": 120,
+      "Normal & Reactive": 116
+    },
+    "4": {
+      "Acute Lymphoblastic Leukemia": 63,
+      "Acute Myeloid Leukemia": 145,
+      "Chronic Lymphocytic Leukemia": 110,
+      "Chronic Myeloid Leukemia": 111,
+      "Normal & Reactive": 136
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Raw dataset (download from Zenodo DOI: 10.5281/zenodo.17814776)
+Leukemia_Peripheral_Smear_HPF_Dataset/
+*.zip
+
+# Model checkpoints & Python caches
+checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
